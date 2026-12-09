@@ -1,0 +1,520 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EZ Rent A Car — Fort Lee, NJ car rental</title>
+<meta name="description" content="EZ Rent A Car in Fort Lee, NJ. Midsize, full size, SUV and minivan rentals, free local pick-up and drop-off, and insurance replacement rentals. Call 201-242-1500.">
+<link rel="icon" href="ez-logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,'IBM Plex Sans KR',system-ui,sans-serif;color:#161B3D;background:#F6F5F1;line-height:1.4}
+h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif;margin:0}
+html[lang="ko"] body,html[lang="ko"] h1,html[lang="ko"] h2,html[lang="ko"] h3,html[lang="ko"] .num,html[lang="ko"] .brandtxt{font-family:'IBM Plex Sans KR',sans-serif;letter-spacing:-0.01em}
+html[lang="ko"] body{word-break:keep-all}
+a{color:#1E2F9E}a:hover{color:#141F6B}
+button,input,select{font:inherit}
+[hidden]{display:none!important}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px;align-items:center}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.topbar{background:#1E2F9E;color:#E8ECEF;font-size:14px}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.langs{display:flex;gap:6px}
+.langs button{min-height:32px;padding:0 12px;border:0;border-radius:999px;background:transparent;color:#fff;font-weight:600;cursor:pointer}
+.langs button[aria-pressed="true"]{background:#fff;color:#1E2F9E}
+header.site{background:#fff;border-bottom:1px solid #E3E1DA}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+.logo img{height:64px;width:auto;display:block}
+nav.main{display:flex;gap:28px;flex-wrap:wrap;font-size:15px;font-weight:500}
+nav.main a{text-decoration:none;color:#161B3D}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:10px;font-weight:700;text-decoration:none;cursor:pointer;border:0}
+.btn-green{background:#7AC143;color:#161B3D}.btn-green:hover{background:#6CB236;color:#161B3D}
+.btn-blue{background:#1E2F9E;color:#fff}.btn-blue:hover{background:#141F6B;color:#fff}
+.btn-line{background:#fff;color:#1E2F9E;border:1.5px solid #1E2F9E}
+.btn-ghost{background:transparent;color:#fff;border:1.5px solid #8E98D8}
+.btn[disabled]{opacity:.6;cursor:wait}
+.pill{border-radius:999px}
+.hero{background:#1E2F9E;color:#fff}
+.hero .wrap{padding-top:72px;padding-bottom:80px}
+.eyebrow{font-size:14px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#7AC143}
+.hero h1{font-size:58px;line-height:1.04;letter-spacing:-0.03em;margin:20px 0}
+.hero p.lead{font-size:19px;line-height:1.55;color:#C9D2DA;max-width:520px;margin:0 0 24px}
+.card{background:#fff;color:#161B3D;border-radius:18px;padding:32px}
+.form{display:flex;flex-direction:column;gap:16px}
+.form h2{font-size:26px}
+label.f{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600}
+label.f input,label.f select{height:48px;border:1px solid #C9CDD2;border-radius:8px;padding:0 12px;font-weight:400;font-size:15px;background:#fff;color:#161B3D;width:100%}
+.alert{margin:0;font-size:14px;color:#B42318;font-weight:600}
+.note{margin:0;font-size:13px;color:#5A6672}
+.chosen{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#F1F3FC;border-radius:10px;padding:12px 16px;font-size:15px}
+.trust{background:#fff;border-bottom:1px solid #E3E1DA}
+.trust .wrap{padding-top:28px;padding-bottom:28px;font-size:15px}
+.trust strong{display:block;font-size:17px}.ti-row{display:flex;gap:14px;align-items:flex-start}.ti{flex-shrink:0;background:#EEF7E4;border-radius:12px;padding:8px;box-sizing:content-box}.trust span{color:#5A6672}
+section.ins{padding:72px 0}
+.insbox{background:#EEF7E4;color:#161B3D;border-radius:24px;padding:56px;border:1px solid #D7ECC4}
+.insbox h2{font-size:38px;line-height:1.12;margin:14px 0}
+.insbox p{color:#3E4A57;font-size:17px;line-height:1.6;margin:0}
+.steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:16px}
+.steps li{display:flex;gap:16px;align-items:flex-start;background:#fff;border-radius:14px;padding:18px;font-size:16px;line-height:1.5}
+.steps .n{flex-shrink:0;width:34px;height:34px;border-radius:50%;background:#7AC143;color:#161B3D;font-weight:700;display:flex;align-items:center;justify-content:center}
+.req{padding-bottom:88px}
+.req h2,.loc h2{font-size:42px;letter-spacing:-0.02em;margin-bottom:28px}
+.box{background:#fff;border:1px solid #E3E1DA;border-radius:16px;padding:28px}
+.box h3{font-size:20px;margin-bottom:8px}.box p{margin:0;color:#5A6672;font-size:15px;line-height:1.5}
+.loc{background:#fff;border-top:1px solid #E3E1DA}
+.loc .wrap{padding-top:80px;padding-bottom:80px;align-items:stretch}
+.hours{border-collapse:collapse;font-size:16px;max-width:380px;width:100%;margin:20px 0}
+.hours td{padding:10px 0;border-bottom:1px solid #E3E1DA}.hours td:last-child{text-align:right;font-weight:600}
+.map{width:100%;min-height:360px;border:0;border-radius:18px}
+footer{background:#141F6B;color:#B9C3CC;font-size:14px}
+footer .wrap{padding-top:28px;padding-bottom:28px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.logochip{background:#fff;border-radius:10px;padding:8px 12px;display:inline-flex}.logochip img{height:48px;display:block}
+.linkbtn{background:none;border:0;color:inherit;text-decoration:underline;cursor:pointer;min-height:44px;padding:0}
+.overlay{position:fixed;inset:0;background:rgba(12,18,56,.6);display:flex;align-items:flex-start;justify-content:center;padding:48px 16px;overflow-y:auto;z-index:50}
+.dialog{background:#fff;border-radius:18px;width:100%;max-width:760px;padding:32px;display:flex;flex-direction:column;gap:20px;box-shadow:0 30px 80px rgba(0,0,0,.3)}
+.dialog.sm{max-width:420px;margin-top:10vh}
+.dhead{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.dhead p{margin:6px 0 0;color:#5A6672;font-size:15px}
+.x{flex-shrink:0;width:44px;height:44px;border:0;background:#EEF0F6;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;color:#161B3D}
+.rate{display:flex;align-items:center;gap:16px;flex-wrap:wrap;border:2px solid #E3E1DA;border-radius:14px;padding:16px 20px}
+.rate.on{border-color:#1E2F9E;background:#F1F3FC}
+.rate .nm{flex:1 1 180px;display:flex;flex-direction:column;gap:2px}
+.rate .nm b{font-family:'Space Grotesk',sans-serif;font-size:20px}
+.rate small{color:#5A6672;font-size:14px}
+.num{font-family:'Space Grotesk',sans-serif;font-size:30px;font-weight:700}
+.gtk{background:#EEF7E4;border-radius:14px;padding:18px 20px}
+.gtk ul{margin:8px 0 0;padding-left:18px;font-size:14px;line-height:1.5}
+.details main{padding-top:48px;padding-bottom:80px}
+.drow{display:flex;flex-wrap:wrap;gap:32px;align-items:flex-start}
+.drow form{flex:999 1 480px;min-width:0;border:1px solid #E3E1DA}
+.summary{flex:1 1 300px;background:#1E2F9E;color:#fff;border-radius:18px;padding:28px;display:flex;flex-direction:column;gap:16px}
+.summary span{display:block;font-size:13px;color:#C9D2DA}
+.done{max-width:640px;margin:0 auto;text-align:center;align-items:center;display:flex;flex-direction:column;gap:18px;border:1px solid #E3E1DA}
+.check{width:64px;height:64px;border-radius:50%;background:#7AC143;display:flex;align-items:center;justify-content:center}
+.admin header{background:#1E2F9E;color:#fff}
+.admin header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-top:14px;padding-bottom:14px}
+.tabs{background:#fff;border-bottom:1px solid #E3E1DA}
+.tabs .wrap{display:flex;gap:8px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+.tabs button{min-height:44px;padding:0 18px;border:0;border-radius:10px;background:#EEF0F6;color:#161B3D;font-weight:600;cursor:pointer}
+.tabs button[aria-pressed="true"]{background:#1E2F9E;color:#fff}
+.admin main{padding-top:40px;padding-bottom:72px;display:flex;flex-direction:column;gap:24px}
+.admin h1{font-size:38px;letter-spacing:-0.02em}
+.tablebox{background:#fff;border:1px solid #E3E1DA;border-radius:16px;overflow-x:auto}
+.trow{display:grid;gap:16px;padding:14px 20px;align-items:center;border-top:1px solid #E3E1DA;font-size:15px}
+.trow.head{background:#EEF0F6;border-top:0;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#4A5260}
+.res .trow{grid-template-columns:1.1fr 1.8fr 1fr 1.5fr 1.5fr 150px;min-width:980px}
+.rts .trow{grid-template-columns:2fr 1fr 1fr 1fr 110px;min-width:680px}
+.trow input,.trow select{height:44px;border:1px solid #C9CDD2;border-radius:8px;padding:0 10px;font-size:15px;min-width:0;width:100%;background:#fff}
+.trow a{font-size:14px;overflow-wrap:anywhere}
+.st-Confirmed{background:#EEF7E4!important}.st-Cancelled{background:#FDECEA!important}
+.empty{background:#fff;border:1px dashed #C9CDD2;border-radius:16px;padding:48px 24px;text-align:center;color:#5A6672}
+.ok{color:#2B6A1A;font-weight:600}
+@media (max-width:900px){.g2,.g3,.g4{grid-template-columns:minmax(0,1fr)}header.site .wrap{gap:12px}nav.main{order:3;width:100%;gap:18px;font-size:14px;overflow-x:auto;white-space:nowrap;flex-wrap:nowrap;padding:4px 0 2px;border-top:1px solid #EEF0F6}nav.main a{padding:8px 0}.logo img{height:52px}.wrap{padding:0 20px}.hero h1{font-size:40px}.insbox{padding:32px}.card{padding:24px}}
+</style>
+</head>
+<body>
+
+<div id="site">
+<div class="topbar"><div class="wrap"><span data-t="tagline">Free local pick-up &amp; drop-off · Serving New York &amp; New Jersey</span>
+<span class="langs"><button type="button" data-lang="en" lang="en">English</button><button type="button" data-lang="es" lang="es">Español</button><button type="button" data-lang="ko" lang="ko">한국어</button></span></div></div>
+<header class="site"><div class="wrap">
+<a class="logo" href="#"><img src="ez-logo.svg" alt="EZ Rent A Car"></a>
+<nav class="main"><a href="#insurance" data-t="navIns">Insurance Replacement</a><a href="#requirements" data-t="navReq">Requirements</a><a href="#location" data-t="navLoc">Location &amp; Hours</a></nav>
+<a class="btn btn-green pill" href="tel:2012421500"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>201-242-1500</a>
+</div></header>
+
+<section class="hero"><div class="wrap g2">
+<div>
+<span class="eyebrow" data-t="eyebrow">Fort Lee, New Jersey</span>
+<h1 data-t="h1">Rent a car the easy way. Drive away today.</h1>
+<p class="lead" data-t="lead">Clean sedans, SUVs and minivans from $50 a day — with free local pick-up and drop-off, and direct billing for insurance replacement rentals.</p>
+<div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn btn-green" href="#reserve" data-t="reserveNow">Reserve now</a><a class="btn btn-ghost" href="#insurance" data-t="accident">In an accident? Start here</a></div>
+</div>
+<form id="reserve" class="card form" novalidate>
+<h2 data-t="formTitle">Reserve your car</h2>
+<div class="g2" style="gap:14px">
+<label class="f"><span data-t="pickDate">Pick-up date</span><input type="date" id="pickDate" required></label>
+<label class="f"><span data-t="pickTime">Pick-up time</span><select id="pickTime"></select></label>
+<label class="f"><span data-t="retDate">Return date</span><input type="date" id="retDate" required></label>
+<label class="f"><span data-t="retTime">Return time</span><select id="retTime"></select></label>
+</div>
+<p class="alert" id="sunAlert" role="alert" data-t="sunAlert" hidden>We're closed on Sundays. Please choose another day.</p>
+<label class="f"><span data-t="age">Driver's age</span><select id="age"><option value="25+" data-t="age25">25 and over</option><option value="21-24" data-t="age21">21 – 24</option></select></label>
+<p class="note" id="underage" data-t="underage" style="font-size:14px;color:#3E4A57" hidden>Additional fees may apply for drivers 21–24.</p>
+<div class="chosen" id="chosenBox" hidden><span><span data-t="carLabel">Car:</span> <strong id="chosenName"></strong></span><span id="chosenRate" style="font-weight:600"></span></div>
+<button type="button" class="btn btn-line" id="chooseBtn" style="height:54px"></button>
+<button type="submit" class="btn btn-green" style="height:54px;font-size:17px" data-t="reserveNow">Reserve now</button>
+<p class="alert" id="needCar" role="alert" data-t="needCar" hidden>Please choose a car before submitting.</p>
+<p class="alert" id="needDates" role="alert" data-t="needDates" hidden>Please choose your pick-up and return dates.</p>
+<p class="alert" id="errTime" role="alert" data-t="errTime" hidden>Return time must be after pick-up time.</p>
+<p class="note" data-t="hoursNote">Open Mon–Fri 8am–6pm, Sat 8am–3pm, closed Sunday. Prefer to talk? Call 201-242-1500.</p>
+</form>
+</div></section>
+
+<div class="trust"><div class="wrap g4">
+<div class="ti-row"><svg class="ti" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1E2F9E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M3 13l2-5a2 2 0 0 1 1.9-1.4h10.2A2 2 0 0 1 19 8l2 5v4h-2"/><path d="M5 17H3v-4h18"/><circle cx="7.5" cy="17" r="1.8"/><circle cx="16.5" cy="17" r="1.8"/></svg><div><strong data-t="tr1">Free pick-up &amp; drop-off</strong><span data-t="tr1s">For local customers</span></div></div>
+<div class="ti-row"><svg class="ti" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1E2F9E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18a8 8 0 1 1 16 0"/><path d="M12 18l4-5"/><path d="M4 18h16"/></svg><div><strong data-t="tr2">150 miles / day</strong><span data-t="tr2s">Included with every rental</span></div></div>
+<div class="ti-row"><svg class="ti" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1E2F9E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg><div><strong data-t="tr3">Insurance billing</strong><span data-t="tr3s">We invoice your insurer</span></div></div>
+<div class="ti-row"><svg class="ti" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1E2F9E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><strong data-t="tr4">NY &amp; NJ</strong><span data-t="tr4s">Right off the GW Bridge</span></div></div>
+</div></div>
+
+<section class="ins" id="insurance"><div class="wrap"><div class="insbox g2">
+<div><span class="eyebrow" style="color:#2B6A1A" data-t="insEyebrow">Insurance replacement</span><h2 data-t="insTitle">Car in the shop after an accident? We'll get you moving today.</h2><p data-t="insLead">We work with insurance companies and bill them directly, so you can focus on getting your car fixed.</p></div>
+<ol class="steps">
+<li><span class="n">1</span><span><strong data-t="s1a">Call us</strong> <span data-t="s1b">with your insurance company and claim number.</span></span></li>
+<li><span class="n">2</span><span><strong data-t="s2a">We confirm</strong> <span data-t="s2b">the rental with your insurer.</span></span></li>
+<li><span class="n">3</span><span><strong data-t="s3a">Pick up your car</strong> <span data-t="s3b">at our Fort Lee office and drive away.</span></span></li>
+</ol>
+</div></div></section>
+
+<section class="req wrap" id="requirements">
+<h2 data-t="reqTitle">What you need to rent</h2>
+<div class="g3">
+<div class="box"><h3 data-t="req1">Age 21 or older</h3><p data-t="req1s">Drivers 25+ rent at standard rates. Drivers 21–24 are welcome too.</p></div>
+<div class="box"><h3 data-t="req2">Valid driver's license</h3><p data-t="req2s">In the renter's name, current and unexpired.</p></div>
+<div class="box"><h3 data-t="req3">Major credit card</h3><p data-t="req3s">Also in the renter's name.</p></div>
+</div>
+</section>
+
+<section class="loc" id="location"><div class="wrap g2">
+<div>
+<h2 data-t="locTitle">Visit us in Fort Lee</h2>
+<div style="font-size:18px;line-height:1.5"><strong>2067 Lemoine Avenue</strong><br>Fort Lee, NJ 07024<br><a href="https://www.google.com/maps/search/?api=1&amp;query=2067+Lemoine+Ave+Fort+Lee+NJ+07024" target="_blank" rel="noopener" style="font-size:15px;font-weight:600" data-t="directions">Get directions →</a></div>
+<table class="hours">
+<tr><td data-t="monfri">Monday – Friday</td><td data-t="h86">8am – 6pm</td></tr>
+<tr><td data-t="sat">Saturday</td><td data-t="h83">8am – 3pm</td></tr>
+<tr><td data-t="sun">Sunday</td><td style="color:#5A6672;font-weight:400" data-t="closed">Closed</td></tr>
+</table>
+<div style="display:flex;gap:32px;flex-wrap:wrap;font-size:16px"><span><span data-t="phoneWord">Phone</span> <a href="tel:2012421500" style="font-weight:700">201-242-1500</a></span><span style="color:#5A6672" data-t="fax">Fax 201-242-0096</span></div>
+</div>
+<iframe class="map" title="Map: 2067 Lemoine Ave, Fort Lee, NJ" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=2067+Lemoine+Ave,+Fort+Lee,+NJ+07024&amp;output=embed"></iframe>
+</div></section>
+
+<footer><div class="wrap">
+<span class="logochip"><img src="ez-logo.svg" alt="EZ Rent A Car"></span>
+<span>2067 Lemoine Ave, Fort Lee, NJ 07024 · 201-242-1500</span>
+<span style="display:flex;align-items:center;gap:16px;flex-wrap:wrap"><span id="rights"></span><button type="button" class="linkbtn" id="staffBtn" data-t="staffLogin">Staff login</button></span>
+</div></footer>
+</div>
+
+<!-- Rates pop-up -->
+<div class="overlay" id="ratesModal" hidden>
+<div class="dialog" role="dialog" aria-modal="true" aria-labelledby="ratesTitle">
+<div class="dhead"><div><h2 id="ratesTitle" style="font-size:28px" data-t="chooseTitle">Choose your car</h2><p data-t="chooseLead">Daily and weekly rates. The exact model is assigned at pick-up.</p></div>
+<button type="button" class="x" data-close="ratesModal" data-t-aria="close"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+<div id="ratesList" style="display:flex;flex-direction:column;gap:12px"></div>
+<div class="gtk"><strong data-t="gtk">Good to know</strong><ul><li data-t="gtk1">A rental day is 24 hours. Extra hours are 1/3 of the daily rate.</li><li data-t="gtk2">Insurance is charged at the full day rate after 24 hours.</li><li data-t="gtk3">Rates are a guide and may change with availability.</li></ul></div>
+<div style="display:flex;justify-content:flex-end;align-items:center;gap:16px;flex-wrap:wrap">
+<span class="note" id="selectToContinue" style="font-size:15px" data-t="selectToContinue">Select a car to continue</span>
+<button type="button" class="btn btn-green" id="continueBtn" hidden></button>
+</div>
+</div>
+</div>
+
+<!-- Staff login -->
+<div class="overlay" id="loginModal" hidden>
+<form class="dialog sm" id="loginForm" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+<div class="dhead"><div><h2 id="loginTitle" style="font-size:26px">Staff access</h2><p>Enter the password to see reservations and edit rates.</p></div>
+<button type="button" class="x" data-close="loginModal" aria-label="Close"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+<label class="f">Password<input type="password" id="pw" autocomplete="current-password"></label>
+<p class="alert" id="badPw" role="alert" hidden>Wrong password. Try again.</p>
+<button type="submit" class="btn btn-blue" id="unlockBtn">Unlock</button>
+</form>
+</div>
+
+<!-- Step 2: contact details -->
+<div id="details" class="details" hidden>
+<header class="site"><div class="wrap">
+<a class="logo" href="#" id="detailsHome"><img src="ez-logo.svg" alt="EZ Rent A Car"></a>
+<a href="tel:2012421500" style="font-weight:700;text-decoration:none" data-t="questions">Questions? 201-242-1500</a>
+</div></header>
+<main class="wrap">
+<div class="drow" id="detailsForm">
+<form class="card form" id="contactForm" novalidate>
+<div><span class="eyebrow" style="color:#2B6A1A;font-size:13px" data-t="step">Step 2 of 2</span><h1 style="font-size:34px;margin:6px 0" data-t="contactTitle">Your contact details</h1><p class="note" style="font-size:16px" data-t="contactLead">We'll use these to confirm your reservation.</p></div>
+<div class="g2" style="gap:18px;align-items:start">
+<label class="f"><span data-t="first">First name</span><input type="text" id="firstName" autocomplete="given-name" maxlength="60"></label>
+<label class="f"><span data-t="last">Last name</span><input type="text" id="lastName" autocomplete="family-name" maxlength="60"></label>
+<label class="f"><span data-t="phoneNum">Phone number</span><input type="tel" id="phone" autocomplete="tel" maxlength="30"></label>
+<label class="f"><span data-t="email">Email</span><input type="email" id="email" autocomplete="email" maxlength="120"></label>
+</div>
+<p class="alert" id="detailsErr" role="alert" hidden></p>
+<div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between">
+<button type="button" class="btn btn-line" id="backBtn" data-t="back">← Back</button>
+<button type="submit" class="btn btn-green" id="confirmBtn" style="font-size:17px" data-t="confirm">Confirm reservation</button>
+</div>
+</form>
+<aside class="summary">
+<h2 style="font-size:22px" data-t="yourRes">Your reservation</h2>
+<div><span data-t="car">Car</span><strong id="sCar" style="font-size:18px"></strong><div id="sRate" style="color:#C9D2DA;font-size:15px"></div></div>
+<div><span data-t="pickup">Pick-up</span><strong id="sPick"></strong></div>
+<div><span data-t="ret">Return</span><strong id="sRet"></strong></div>
+<div><span data-t="age">Driver's age</span><strong id="sAge"></strong></div>
+<button type="button" class="linkbtn" id="changeBtn" style="color:#A9DD7F;font-weight:600;align-self:flex-start" data-t="change">Change dates or car</button>
+</aside>
+</div>
+<div class="card done" id="doneBox" role="status" hidden>
+<div class="check" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#161B3D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></div>
+<h1 id="thanks" style="font-size:32px"></h1>
+<p id="doneText" style="margin:0;font-size:17px;line-height:1.55;color:#5A6672"></p>
+<p id="doneDates" class="note" style="font-size:15px"></p>
+<button type="button" class="btn btn-blue" id="homeBtn" data-t="home">Back to home</button>
+</div>
+</main>
+</div>
+
+<!-- Staff area (English only) -->
+<div id="admin" class="admin" lang="en" hidden>
+<header><div class="wrap">
+<div style="display:flex;align-items:center;gap:14px"><span class="logochip" style="padding:6px 10px"><img src="ez-logo.svg" alt="EZ Rent A Car" style="height:36px"></span><span class="brandtxt" style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px">Staff area</span></div>
+<button type="button" class="btn btn-ghost" id="logoutBtn">← Back to website</button>
+</div></header>
+<nav class="tabs" aria-label="Staff sections"><div class="wrap"><button type="button" id="tabRes" aria-pressed="true">Reservations</button><button type="button" id="tabRates" aria-pressed="false">Rates</button></div></nav>
+<main class="wrap" id="paneRes">
+<div style="display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap"><div><h1>Reservations</h1><p class="note" style="font-size:16px;margin-top:8px">Requests from the website, newest first. Call or email the customer, then mark each one Confirmed or Cancelled.</p></div><button type="button" class="btn btn-line" id="refreshBtn">Refresh</button></div>
+<div id="resBox"></div>
+</main>
+<main class="wrap" id="paneRates" hidden>
+<div><h1>Edit rates</h1><p class="note" style="font-size:16px;margin-top:8px">Change prices, rename, add or remove car classes. Customers see the new rates as soon as you save.</p></div>
+<div class="tablebox rts"><div class="trow head"><span>Car class</span><span>Per day ($)</span><span>Per week ($)</span><span>Extra mile (¢)</span><span></span></div><div id="ratesEdit"></div></div>
+<div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+<button type="button" class="btn btn-line" id="addClassBtn">+ Add car class</button>
+<button type="button" class="btn btn-green" id="saveRatesBtn">Save changes</button>
+<span id="ratesMsg" role="status"></span>
+</div>
+</main>
+</div>
+
+<script>
+const API = 'https://script.google.com/macros/s/AKfycbyRiXO1xcUuHlScrcoG52euWJzVUaLTEMktj-U-mTq05XwqbUspraA7d_sNLLQCVCNh/exec';
+const T = {"en": {"tagline": "Free local pick-up & drop-off · Serving New York & New Jersey", "navIns": "Insurance Replacement", "navReq": "Requirements", "navLoc": "Location & Hours", "eyebrow": "Fort Lee, New Jersey", "h1": "Rent a car the easy way. Drive away today.", "lead": "Clean sedans, SUVs and minivans from {from} a day — with free local pick-up and drop-off, and direct billing for insurance replacement rentals.", "reserveNow": "Reserve now", "accident": "In an accident? Start here", "formTitle": "Reserve your car", "pickDate": "Pick-up date", "pickTime": "Pick-up time", "retDate": "Return date", "retTime": "Return time", "closedSun": "Closed on Sundays", "sunAlert": "We're closed on Sundays. Please choose another day.", "age": "Driver's age", "carLabel": "Car:", "needCar": "Please choose a car before submitting.", "needDates": "Please choose your pick-up and return dates.", "hoursNote": "Open Mon–Fri 8am–6pm, Sat 8am–3pm, closed Sunday. Prefer to talk? Call 201-242-1500.", "tr1": "Free pick-up & drop-off", "tr1s": "For local customers", "tr2": "150 miles / day", "tr2s": "Included with every rental", "tr3": "Insurance billing", "tr3s": "We invoice your insurer", "tr4": "NY & NJ", "tr4s": "Right off the GW Bridge", "insEyebrow": "Insurance replacement", "insTitle": "Car in the shop after an accident? We'll get you moving today.", "insLead": "We work with insurance companies and bill them directly, so you can focus on getting your car fixed.", "s1a": "Call us", "s1b": "with your insurance company and claim number.", "s2a": "We confirm", "s2b": "the rental with your insurer.", "s3a": "Pick up your car", "s3b": "at our Fort Lee office and drive away.", "reqTitle": "What you need to rent", "req1": "Age 21 or older", "req1s": "Drivers 25+ rent at standard rates. Drivers 21–24 are welcome too.", "req2": "Valid driver's license", "req2s": "In the renter's name, current and unexpired.", "req3": "Major credit card", "req3s": "Also in the renter's name.", "locTitle": "Visit us in Fort Lee", "directions": "Get directions →", "monfri": "Monday – Friday", "h86": "8am – 6pm", "sat": "Saturday", "h83": "8am – 3pm", "sun": "Sunday", "closed": "Closed", "phoneWord": "Phone", "fax": "Fax 201-242-0096", "rights": "© 2026 EZ Rent A Car. All rights reserved.", "chooseTitle": "Choose your car", "chooseLead": "Daily and weekly rates. The exact model is assigned at pick-up.", "perDayShort": "/ day", "gtk": "Good to know", "gtk1": "A rental day is 24 hours. Extra hours are 1/3 of the daily rate.", "gtk2": "Insurance is charged at the full day rate after 24 hours.", "gtk3": "Rates are a guide and may change with availability.", "selectToContinue": "Select a car to continue", "questions": "Questions? 201-242-1500", "step": "Step 2 of 2", "contactTitle": "Your contact details", "contactLead": "We'll use these to confirm your reservation.", "first": "First name", "last": "Last name", "phoneNum": "Phone number", "email": "Email", "back": "← Back", "confirm": "Confirm reservation", "yourRes": "Your reservation", "car": "Car", "pickup": "Pick-up", "ret": "Return", "change": "Change dates or car", "home": "Back to home", "milesIncl": "150 mi/day included · extra miles", "age25": "25 and over", "age21": "21 – 24", "close": "Close", "perDay": " / day", "perWeek": " / week", "perMile": "¢/mi", "select": "Select", "selected": "Selected", "chooseCar": "Choose a car →", "changeCar": "Change car", "continue": "Continue with {car} →", "thanks": "Thank you, {first}!", "doneText": "Your reservation request for a {car} was sent. We'll contact you at {phone} or {email} to confirm.", "errMissing": "Please fill in all four fields.", "errEmail": "Please enter a valid email address.", "errPhone": "Please enter a 10-digit phone number.", "staffLogin": "Staff login", "sending": "Sending…", "errServer": "Something went wrong. Please try again or call 201-242-1500.", "ratesLoading": "Loading rates…", "ratesError": "Rates could not be loaded. Please call 201-242-1500.", "errCar": "That car class is no longer available. Please choose again.", "errTime": "Return time must be after pick-up time.", "underage": "Additional fees may apply for drivers 21–24.", "menu": "Menu"}, "ko": {"tagline": "무료 현지 픽업·반납 · 뉴욕 및 뉴저지 지역 서비스", "navIns": "보험 대차", "navReq": "대여 조건", "navLoc": "위치 및 영업시간", "eyebrow": "뉴저지주 포트리", "h1": "쉽고 편리한 렌터카. 오늘 바로 출발하세요.", "lead": "하루 {from}부터 깨끗한 세단, SUV, 미니밴을 이용하세요. 무료 현지 픽업·반납 서비스와 보험 대차 시 보험사 직접 청구가 가능합니다.", "reserveNow": "지금 예약하기", "accident": "사고가 나셨나요? 여기서 시작하세요", "formTitle": "차량 예약", "pickDate": "픽업 날짜", "pickTime": "픽업 시간", "retDate": "반납 날짜", "retTime": "반납 시간", "closedSun": "일요일 휴무", "sunAlert": "일요일은 휴무입니다. 다른 날짜를 선택해 주세요.", "age": "운전자 나이", "carLabel": "차량:", "needCar": "예약하기 전에 차량을 선택해 주세요.", "needDates": "픽업 및 반납 날짜를 선택해 주세요.", "hoursNote": "영업시간: 월–금 오전 8시–오후 6시, 토 오전 8시–오후 3시, 일요일 휴무. 전화 문의: 201-242-1500", "tr1": "무료 픽업·드롭오프", "tr1s": "현지 고객 대상", "tr2": "하루 150마일", "tr2s": "모든 대여에 포함", "tr3": "보험사 청구", "tr3s": "보험사에 직접 청구합니다", "tr4": "뉴욕 & 뉴저지", "tr4s": "조지 워싱턴 브리지 바로 옆", "insEyebrow": "보험 대차", "insTitle": "사고로 차가 정비소에 있나요? 오늘 바로 차량을 준비해 드립니다.", "insLead": "보험사와 협력하여 직접 청구하므로, 고객님은 차량 수리에만 집중하시면 됩니다.", "s1a": "전화 주세요", "s1b": "— 보험사 이름과 클레임 번호를 알려 주세요.", "s2a": "확인해 드립니다", "s2b": "— 보험사와 대여를 확인합니다.", "s3a": "차량을 픽업하세요", "s3b": "— 포트리 매장에서 차량을 받아 바로 출발하세요.", "reqTitle": "대여에 필요한 것", "req1": "만 21세 이상", "req1s": "25세 이상은 일반 요금으로 대여할 수 있으며, 21–24세도 대여 가능합니다.", "req2": "유효한 운전면허증", "req2s": "대여자 본인 명의, 유효기간 내", "req3": "주요 신용카드", "req3s": "대여자 본인 명의", "locTitle": "포트리 매장 방문", "directions": "길찾기 →", "monfri": "월요일 – 금요일", "h86": "오전 8시 – 오후 6시", "sat": "토요일", "h83": "오전 8시 – 오후 3시", "sun": "일요일", "closed": "휴무", "phoneWord": "전화", "fax": "팩스 201-242-0096", "rights": "© 2026 EZ Rent A Car. 모든 권리 보유.", "chooseTitle": "차량을 선택하세요", "chooseLead": "일일 및 주간 요금입니다. 정확한 차종은 픽업 시 배정됩니다.", "perDayShort": "/ 일", "gtk": "알아두세요", "gtk1": "대여 1일은 24시간입니다. 추가 시간당 일일 요금의 1/3이 부과됩니다.", "gtk2": "24시간이 지나면 보험료는 하루 요금 전액으로 부과됩니다.", "gtk3": "요금은 참고용이며 차량 상황에 따라 변경될 수 있습니다.", "selectToContinue": "계속하려면 차량을 선택하세요", "questions": "문의: 201-242-1500", "step": "2단계 / 2단계", "contactTitle": "연락처 정보", "contactLead": "예약 확인 연락에 사용됩니다.", "first": "이름", "last": "성", "phoneNum": "전화번호", "email": "이메일", "back": "← 뒤로", "confirm": "예약 확정", "yourRes": "예약 내역", "car": "차량", "pickup": "픽업", "ret": "반납", "change": "날짜 또는 차량 변경", "home": "홈으로 돌아가기", "milesIncl": "하루 150마일 포함 · 추가 마일", "age25": "25세 이상", "age21": "21–24세", "close": "닫기", "perDay": " / 일", "perWeek": " / 주", "perMile": "¢/마일", "select": "선택", "selected": "선택됨", "chooseCar": "차량 선택 →", "changeCar": "차량 변경", "continue": "{car} 선택하고 계속 →", "thanks": "{first}님, 감사합니다!", "doneText": "{car} 예약 요청이 접수되었습니다. 확인을 위해 {phone} 또는 {email}(으)로 연락드리겠습니다.", "errMissing": "네 항목을 모두 입력해 주세요.", "errEmail": "올바른 이메일 주소를 입력해 주세요.", "errPhone": "전화번호 10자리를 입력해 주세요.", "staffLogin": "직원 로그인", "sending": "전송 중…", "errServer": "문제가 발생했습니다. 다시 시도하시거나 201-242-1500으로 전화해 주세요.", "ratesLoading": "요금 불러오는 중…", "ratesError": "요금을 불러올 수 없습니다. 201-242-1500으로 전화해 주세요.", "errCar": "해당 차종은 더 이상 이용할 수 없습니다. 다시 선택해 주세요.", "errTime": "반납 시간은 픽업 시간 이후여야 합니다.", "underage": "21–24세 운전자에게는 추가 요금이 부과될 수 있습니다.", "menu": "메뉴"}, "es": {"tagline": "Recogida y entrega local gratis · Servimos Nueva York y Nueva Jersey", "navIns": "Reemplazo por seguro", "navReq": "Requisitos", "navLoc": "Ubicación y horario", "eyebrow": "Fort Lee, Nueva Jersey", "h1": "Alquila un auto fácil. Sal manejando hoy mismo.", "lead": "Sedanes, SUV y minivans limpios desde {from} al día, con recogida y entrega local gratis y facturación directa a tu seguro en alquileres de reemplazo.", "reserveNow": "Reservar ahora", "accident": "¿Tuviste un accidente? Empieza aquí", "formTitle": "Reserva tu auto", "pickDate": "Fecha de recogida", "pickTime": "Hora de recogida", "retDate": "Fecha de devolución", "retTime": "Hora de devolución", "closedSun": "Cerrado los domingos", "sunAlert": "Los domingos estamos cerrados. Por favor elige otro día.", "age": "Edad del conductor", "carLabel": "Auto:", "needCar": "Por favor elige un auto antes de continuar.", "needDates": "Por favor elige las fechas de recogida y devolución.", "hoursNote": "Abierto lun–vie 8am–6pm, sáb 8am–3pm, domingo cerrado. ¿Prefieres hablar? Llama al 201-242-1500.", "tr1": "Recogida y regreso gratis", "tr1s": "Para clientes locales", "tr2": "150 millas / día", "tr2s": "Incluidas en cada alquiler", "tr3": "Facturación al seguro", "tr3s": "Facturamos a tu aseguradora", "tr4": "NY y NJ", "tr4s": "Junto al puente George Washington", "insEyebrow": "Reemplazo por seguro", "insTitle": "¿Tu auto está en el taller por un accidente? Te ponemos en marcha hoy.", "insLead": "Trabajamos con las aseguradoras y les facturamos directamente, para que tú solo te ocupes de reparar tu auto.", "s1a": "Llámanos", "s1b": "con el nombre de tu aseguradora y el número de reclamo.", "s2a": "Confirmamos", "s2b": "el alquiler con tu aseguradora.", "s3a": "Recoge tu auto", "s3b": "en nuestra oficina de Fort Lee y sal manejando.", "reqTitle": "Lo que necesitas para alquilar", "req1": "Tener 21 años o más", "req1s": "Desde 25 años se alquila con tarifa estándar. De 21 a 24 años también puedes alquilar.", "req2": "Licencia de conducir válida", "req2s": "A nombre de quien alquila, vigente.", "req3": "Tarjeta de crédito principal", "req3s": "También a nombre de quien alquila.", "locTitle": "Visítanos en Fort Lee", "directions": "Cómo llegar →", "monfri": "Lunes – viernes", "h86": "8am – 6pm", "sat": "Sábado", "h83": "8am – 3pm", "sun": "Domingo", "closed": "Cerrado", "phoneWord": "Teléfono", "fax": "Fax 201-242-0096", "rights": "© 2026 EZ Rent A Car. Todos los derechos reservados.", "chooseTitle": "Elige tu auto", "chooseLead": "Tarifas diarias y semanales. El modelo exacto se asigna al recoger el auto.", "perDayShort": "/ día", "gtk": "Bueno saber", "gtk1": "Un día de alquiler son 24 horas. Cada hora extra cuesta 1/3 de la tarifa diaria.", "gtk2": "Después de 24 horas, el seguro se cobra por día completo.", "gtk3": "Las tarifas son orientativas y pueden cambiar según disponibilidad.", "selectToContinue": "Elige un auto para continuar", "questions": "¿Preguntas? 201-242-1500", "step": "Paso 2 de 2", "contactTitle": "Tus datos de contacto", "contactLead": "Los usaremos para confirmar tu reserva.", "first": "Nombre", "last": "Apellido", "phoneNum": "Número de teléfono", "email": "Correo electrónico", "back": "← Atrás", "confirm": "Confirmar reserva", "yourRes": "Tu reserva", "car": "Auto", "pickup": "Recogida", "ret": "Devolución", "change": "Cambiar fechas o auto", "home": "Volver al inicio", "milesIncl": "150 mi/día incluidas · milla extra", "age25": "25 años o más", "age21": "21 – 24 años", "close": "Cerrar", "perDay": " / día", "perWeek": " / semana", "perMile": "¢/milla", "select": "Elegir", "selected": "Elegido", "chooseCar": "Elegir auto →", "changeCar": "Cambiar auto", "continue": "Continuar con {car} →", "thanks": "¡Gracias, {first}!", "doneText": "Recibimos tu solicitud de reserva de un {car}. Te contactaremos al {phone} o a {email} para confirmarla.", "errMissing": "Por favor completa los cuatro campos.", "errEmail": "Por favor escribe un correo electrónico válido.", "errPhone": "Por favor escribe un teléfono de 10 dígitos.", "staffLogin": "Acceso del personal", "sending": "Enviando…", "errServer": "Algo salió mal. Inténtalo de nuevo o llama al 201-242-1500.", "ratesLoading": "Cargando tarifas…", "ratesError": "No se pudieron cargar las tarifas. Llama al 201-242-1500.", "errCar": "Esa categoría ya no está disponible. Por favor elige de nuevo.", "errTime": "La hora de devolución debe ser posterior a la de recogida.", "underage": "Pueden aplicarse cargos adicionales para conductores de 21 a 24 años.", "menu": "Menú"}};
+const AGE_EN = { '25+': '25 and over', '21-24': '21 – 24' };
+let lang = 'en', rates = [], picked = null, chosen = null, staffPw = null, draft = [];
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const fill = (str, o) => str.replace(/\{(\w+)\}/g, (_, k) => (o[k] != null ? o[k] : ''));
+const t = (k) => (T[lang] && T[lang][k]) || T.en[k] || '';
+const fromPrice = () => '$' + (rates.length ? Math.min(...rates.map((r) => Number(r.day) || 0).filter((n) => n > 0)) : 50);
+const show = (el, on) => { (typeof el === 'string' ? $(el) : el).hidden = !on; };
+
+async function post(body) {
+  const r = await fetch(API, { method: 'POST', body: JSON.stringify(body) });
+  return r.json();
+}
+
+/* ---------- language ---------- */
+function setLang(l) {
+  lang = T[l] ? l : 'en';
+  document.documentElement.lang = lang;
+  try { localStorage.setItem('ezLang', lang); } catch (e) {}
+  document.querySelectorAll('[data-t]').forEach((el) => { el.textContent = fill(t(el.dataset.t), { from: fromPrice() }); });
+  document.querySelectorAll('[data-t-aria]').forEach((el) => el.setAttribute('aria-label', t(el.dataset.tAria)));
+  document.querySelectorAll('.langs button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
+  $('rights').textContent = t('rights').replace('2026', new Date().getFullYear());
+  renderChosen(); renderRates(); renderSummary();
+}
+document.querySelectorAll('.langs button').forEach((b) => b.addEventListener('click', () => setLang(b.dataset.lang)));
+
+/* ---------- dates & times ---------- */
+function timeList(endHour) {
+  const out = [];
+  for (let m = 8 * 60; m <= endHour * 60; m += 30) {
+    const h = Math.floor(m / 60), mm = m % 60;
+    out.push((h > 12 ? h - 12 : h) + ':' + (mm ? '30' : '00') + ' ' + (h < 12 ? 'AM' : 'PM'));
+  }
+  return out;
+}
+const dow = (v) => (v ? new Date(v + 'T12:00:00').getDay() : 1);
+function fillTimes(dateId, selId) {
+  const sel = $(selId), d = dow($(dateId).value), prev = sel.value;
+  sel.innerHTML = '';
+  if (d === 0) { sel.disabled = true; sel.add(new Option(t('closedSun'), '')); return; }
+  sel.disabled = false;
+  timeList(d === 6 ? 15 : 18).forEach((x) => sel.add(new Option(x, x)));
+  if ([...sel.options].some((o) => o.value === prev)) sel.value = prev;
+}
+function checkSun() { show('sunAlert', dow($('pickDate').value) === 0 || dow($('retDate').value) === 0); }
+const today = new Date(); const iso = new Date(today.getTime() - today.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+$('pickDate').min = iso; $('retDate').min = iso;
+$('pickDate').addEventListener('change', () => { fillTimes('pickDate', 'pickTime'); $('retDate').min = $('pickDate').value || iso; if ($('retDate').value && $('retDate').value < $('pickDate').value) { $('retDate').value = ''; fillTimes('retDate', 'retTime'); } checkSun(); show('needDates', false); show('errTime', false); });
+['pickTime', 'retTime'].forEach((id) => $(id).addEventListener('change', () => show('errTime', false)));
+$('age').addEventListener('change', () => show('underage', $('age').value === '21-24'));
+const mins = (x) => { const m = /(\d+):(\d+) (AM|PM)/.exec(x || ''); if (!m) return 0; let h = +m[1] % 12; if (m[3] === 'PM') h += 12; return h * 60 + +m[2]; };
+$('retDate').addEventListener('change', () => { fillTimes('retDate', 'retTime'); checkSun(); show('needDates', false); show('errTime', false); });
+fillTimes('pickDate', 'pickTime'); fillTimes('retDate', 'retTime');
+function fmt(d, tm, l) {
+  if (!d) return '';
+  const loc = { ko: 'ko-KR', es: 'es-US' }[l || lang] || 'en-US';
+  return new Date(d + 'T12:00:00').toLocaleDateString(loc, { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric' }) + ' · ' + tm;
+}
+
+/* ---------- rates pop-up ---------- */
+async function loadRates() {
+  $('ratesList').innerHTML = '<p class="note">' + esc(t('ratesLoading')) + '</p>';
+  try {
+    const r = await fetch(API).then((x) => x.json());
+    rates = r.rates || [];
+  } catch (e) { rates = []; }
+  renderRates();
+  document.querySelectorAll('[data-t="lead"]').forEach((el) => { el.textContent = fill(t('lead'), { from: fromPrice() }); });
+}
+function renderRates() {
+  if (!rates.length) { $('ratesList').innerHTML = '<p class="alert">' + esc(t('ratesError')) + '</p>'; return; }
+  $('ratesList').innerHTML = rates.map((r) => {
+    const on = picked === r.id;
+    return '<div class="rate' + (on ? ' on' : '') + '"><div class="nm"><b>' + esc(r.name) + '</b><small>' + esc(t('milesIncl')) + ' ' + esc(r.mile + t('perMile')) + '</small></div>' +
+      '<div><span class="num">$' + esc(r.day) + '</span> <span class="note" style="font-size:15px">' + esc(t('perDayShort')) + '</span></div>' +
+      '<span class="note" style="font-size:15px;min-width:120px">$' + esc(r.week + t('perWeek')) + '</span>' +
+      '<button type="button" class="btn ' + (on ? 'btn-green' : 'btn-blue') + '" data-pick="' + esc(r.id) + '">' + esc(on ? t('selected') : t('select')) + '</button></div>';
+  }).join('');
+  const p = rates.find((r) => r.id === picked);
+  show('selectToContinue', !p); show('continueBtn', !!p);
+  if (p) $('continueBtn').textContent = fill(t('continue'), { car: p.name });
+}
+$('ratesList').addEventListener('click', (e) => { const b = e.target.closest('[data-pick]'); if (b) { picked = b.dataset.pick; renderRates(); } });
+function openModal(id) { show(id, true); document.body.style.overflow = 'hidden'; const f = $(id).querySelector('button, input'); if (f) f.focus(); }
+function closeModal(id) { show(id, false); document.body.style.overflow = ''; }
+document.querySelectorAll('[data-close]').forEach((b) => b.addEventListener('click', () => closeModal(b.dataset.close)));
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { closeModal('ratesModal'); closeModal('loginModal'); } });
+$('chooseBtn').addEventListener('click', () => { picked = chosen; openModal('ratesModal'); loadRates(); });
+$('continueBtn').addEventListener('click', () => { chosen = picked; closeModal('ratesModal'); show('needCar', false); renderChosen(); });
+function renderChosen() {
+  const c = rates.find((r) => r.id === chosen);
+  show('chosenBox', !!c);
+  if (c) { $('chosenName').textContent = c.name; $('chosenRate').textContent = '$' + c.day + t('perDay'); }
+  $('chooseBtn').textContent = c ? t('changeCar') : t('chooseCar');
+}
+
+/* ---------- step 1 → step 2 ---------- */
+$('reserve').addEventListener('submit', (e) => {
+  e.preventDefault();
+  const pd = $('pickDate').value, rd = $('retDate').value;
+  if (!pd || !rd || rd < pd) { show('needDates', true); return; }
+  if (dow(pd) === 0 || dow(rd) === 0) { checkSun(); return; }
+  if (pd === rd && mins($('retTime').value) <= mins($('pickTime').value)) { show('errTime', true); return; }
+  if (!rates.find((r) => r.id === chosen)) { show('needCar', true); return; }
+  show('site', false); show('details', true); show('detailsForm', true); show('doneBox', false);
+  renderSummary(); window.scrollTo(0, 0); $('firstName').focus();
+});
+function renderSummary() {
+  const c = rates.find((r) => r.id === chosen);
+  $('sCar').textContent = c ? c.name : '';
+  $('sRate').textContent = c ? '$' + c.day + t('perDay') : '';
+  $('sPick').textContent = fmt($('pickDate').value, $('pickTime').value);
+  $('sRet').textContent = fmt($('retDate').value, $('retTime').value);
+  $('sAge').textContent = $('age').value === '21-24' ? t('age21') : t('age25');
+}
+function goHome(e) { if (e) e.preventDefault(); show('details', false); show('site', true); window.scrollTo(0, 0); }
+['backBtn', 'changeBtn', 'homeBtn', 'detailsHome'].forEach((id) => $(id).addEventListener('click', goHome));
+
+$('contactForm').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const v = (id) => $(id).value.trim();
+  const err = (k) => { $('detailsErr').textContent = t(k); show('detailsErr', true); };
+  if (!v('firstName') || !v('lastName') || !v('phone') || !v('email')) return err('errMissing');
+  if (!/^\S+@\S+\.\S+$/.test(v('email'))) return err('errEmail');
+  if (v('phone').replace(/\D/g, '').length < 10) return err('errPhone');
+  show('detailsErr', false);
+  const btn = $('confirmBtn'); btn.disabled = true; btn.textContent = t('sending');
+  try {
+    const r = await post({ action: 'reserve', data: {
+      firstName: v('firstName'), lastName: v('lastName'), phone: v('phone'), email: v('email'), carId: chosen,
+      pickup: fmt($('pickDate').value, $('pickTime').value, 'en'), ret: fmt($('retDate').value, $('retTime').value, 'en'),
+      age: AGE_EN[$('age').value], lang: lang } });
+    if (r.ok) {
+      const c = rates.find((x) => x.id === chosen);
+      $('thanks').textContent = fill(t('thanks'), { first: v('firstName') });
+      $('doneText').textContent = fill(t('doneText'), { car: c ? c.name : '', phone: v('phone'), email: v('email') });
+      $('doneDates').textContent = t('pickup') + ' ' + $('sPick').textContent + ' · ' + t('ret') + ' ' + $('sRet').textContent;
+      show('detailsForm', false); show('doneBox', true); window.scrollTo(0, 0);
+      $('reserve').reset(); chosen = null; renderChosen(); fillTimes('pickDate', 'pickTime'); fillTimes('retDate', 'retTime');
+      ['firstName', 'lastName', 'phone', 'email'].forEach((id) => { $(id).value = ''; });
+    } else if (r.error === 'invalid_car') { err('errCar'); }
+    else { err('errServer'); }
+  } catch (x) { err('errServer'); }
+  btn.disabled = false; btn.textContent = t('confirm');
+});
+
+/* ---------- staff area ---------- */
+function openLogin() { $('pw').value = ''; show('badPw', false); openModal('loginModal'); $('pw').focus(); }
+$('staffBtn').addEventListener('click', openLogin);
+if (location.hash === '#staff') setTimeout(openLogin, 300);
+$('loginForm').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const btn = $('unlockBtn'); btn.disabled = true; btn.textContent = 'Checking…';
+  try {
+    const r = await post({ action: 'list', password: $('pw').value });
+    if (r.ok) {
+      staffPw = $('pw').value; $('pw').value = '';
+      closeModal('loginModal'); show('site', false); show('details', false); show('admin', true); window.scrollTo(0, 0);
+      renderRes(r.reservations); draft = r.rates.map((x) => ({ ...x })); renderDraft(); setTab('res');
+    } else { show('badPw', true); $('pw').value = ''; }
+  } catch (x) { show('badPw', true); }
+  btn.disabled = false; btn.textContent = 'Unlock';
+});
+$('logoutBtn').addEventListener('click', () => { staffPw = null; show('admin', false); show('site', true); $('resBox').innerHTML = ''; window.scrollTo(0, 0); });
+function setTab(which) {
+  $('tabRes').setAttribute('aria-pressed', String(which === 'res'));
+  $('tabRates').setAttribute('aria-pressed', String(which === 'rates'));
+  show('paneRes', which === 'res'); show('paneRates', which === 'rates');
+}
+$('tabRes').addEventListener('click', () => setTab('res'));
+$('tabRates').addEventListener('click', () => setTab('rates'));
+function renderRes(list) {
+  $('tabRes').textContent = 'Reservations (' + list.length + ')';
+  if (!list.length) { $('resBox').innerHTML = '<div class="empty">No reservations yet. New requests from the website will show up here.</div>'; return; }
+  $('resBox').innerHTML = '<div class="tablebox res"><div class="trow head"><span>Received</span><span>Customer</span><span>Car</span><span>Pick-up</span><span>Return</span><span>Status</span></div>' +
+    list.map((r) => '<div class="trow"><span class="note" style="font-size:14px">' + esc(r.received) + '</span>' +
+      '<div style="display:flex;flex-direction:column;gap:2px;min-width:0"><strong>' + esc(r.name) + '</strong><a href="tel:' + esc(r.phone.replace(/[^0-9+]/g, '')) + '">' + esc(r.phone) + '</a><a href="mailto:' + esc(r.email) + '">' + esc(r.email) + '</a></div>' +
+      '<div><strong>' + esc(r.car) + '</strong><div class="note">Age ' + esc(r.age) + (r.lang ? ' · ' + esc(r.lang.toUpperCase()) : '') + '</div></div>' +
+      '<span>' + esc(r.pick) + '</span><span>' + esc(r.ret) + '</span>' +
+      '<select aria-label="Status" class="st-' + esc(r.status) + '" data-id="' + esc(r.id) + '">' + ['New', 'Confirmed', 'Cancelled'].map((s) => '<option' + (s === r.status ? ' selected' : '') + '>' + s + '</option>').join('') + '</select></div>').join('') + '</div>';
+}
+$('resBox').addEventListener('change', async (e) => {
+  const sel = e.target.closest('select[data-id]'); if (!sel) return;
+  sel.disabled = true;
+  try {
+    const r = await post({ action: 'setStatus', password: staffPw, id: sel.dataset.id, status: sel.value });
+    if (r.ok) sel.className = 'st-' + sel.value; else alertStaff('Could not save the status. Please try again.');
+  } catch (x) { alertStaff('Could not save the status. Please try again.'); }
+  sel.disabled = false;
+});
+function alertStaff(msg) { $('ratesMsg').textContent = ''; const p = document.createElement('p'); p.className = 'alert'; p.textContent = msg; $('resBox').prepend(p); setTimeout(() => p.remove(), 5000); }
+$('refreshBtn').addEventListener('click', async () => {
+  const b = $('refreshBtn'); b.disabled = true;
+  try { const r = await post({ action: 'list', password: staffPw }); if (r.ok) { renderRes(r.reservations); } } catch (x) {}
+  b.disabled = false;
+});
+function renderDraft() {
+  $('ratesEdit').innerHTML = draft.map((r, i) => '<div class="trow">' +
+    '<input type="text" aria-label="Car class name" maxlength="40" data-i="' + i + '" data-f="name" value="' + esc(r.name) + '">' +
+    '<input type="number" min="0" aria-label="Price per day" data-i="' + i + '" data-f="day" value="' + esc(r.day) + '">' +
+    '<input type="number" min="0" aria-label="Price per week" data-i="' + i + '" data-f="week" value="' + esc(r.week) + '">' +
+    '<input type="number" min="0" aria-label="Extra mile charge in cents" data-i="' + i + '" data-f="mile" value="' + esc(r.mile) + '">' +
+    '<button type="button" class="linkbtn" style="color:#B42318;font-weight:600;text-decoration:none" data-del="' + i + '">Remove</button></div>').join('');
+}
+$('ratesEdit').addEventListener('input', (e) => { const el = e.target; if (el.dataset.f) { draft[+el.dataset.i][el.dataset.f] = el.dataset.f === 'name' ? el.value : el.value; $('ratesMsg').textContent = 'You have unsaved changes.'; $('ratesMsg').className = 'note'; } });
+$('ratesEdit').addEventListener('click', (e) => { const b = e.target.closest('[data-del]'); if (b) { draft.splice(+b.dataset.del, 1); renderDraft(); $('ratesMsg').textContent = 'You have unsaved changes.'; $('ratesMsg').className = 'note'; } });
+$('addClassBtn').addEventListener('click', () => { draft.push({ id: 'c' + Date.now(), name: 'New class', day: 0, week: 0, mile: 25 }); renderDraft(); });
+$('saveRatesBtn').addEventListener('click', async () => {
+  const b = $('saveRatesBtn'); b.disabled = true; $('ratesMsg').textContent = 'Saving…'; $('ratesMsg').className = 'note';
+  try {
+    const r = await post({ action: 'saveRates', password: staffPw, rates: draft });
+    if (r.ok) { draft = r.rates.map((x) => ({ ...x })); rates = r.rates; renderDraft(); $('ratesMsg').textContent = 'Saved — the website now shows these rates.'; $('ratesMsg').className = 'ok'; }
+    else { $('ratesMsg').textContent = 'Could not save. Please try again.'; $('ratesMsg').className = 'alert'; }
+  } catch (x) { $('ratesMsg').textContent = 'Could not save. Please try again.'; $('ratesMsg').className = 'alert'; }
+  b.disabled = false;
+});
+
+/* ---------- start ---------- */
+let saved = 'en'; try { saved = localStorage.getItem('ezLang') || 'en'; } catch (e) {}
+setLang(saved);
+loadRates();
+</script>
+</body>
+</html>
