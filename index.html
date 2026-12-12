@@ -107,7 +107,7 @@ footer .wrap{padding-top:28px;padding-bottom:28px;display:flex;justify-content:s
 .tablebox{background:#fff;border:1px solid #E3E1DA;border-radius:16px;overflow-x:auto}
 .trow{display:grid;gap:16px;padding:14px 20px;align-items:center;border-top:1px solid #E3E1DA;font-size:15px}
 .trow.head{background:#EEF0F6;border-top:0;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#4A5260}
-.res .trow{grid-template-columns:1.1fr 1.8fr 1fr 1.5fr 1.5fr 150px;min-width:980px}
+.res .trow{grid-template-columns:1.1fr 1.8fr 1fr 1.5fr 1.5fr 150px 84px;min-width:1060px}
 .rts .trow{grid-template-columns:2fr 1fr 1fr 1fr 110px;min-width:680px}
 .trow input,.trow select{height:44px;border:1px solid #C9CDD2;border-radius:8px;padding:0 10px;font-size:15px;min-width:0;width:100%;background:#fff}
 .trow a{font-size:14px;overflow-wrap:anywhere}
@@ -468,12 +468,12 @@ $('tabRates').addEventListener('click', () => setTab('rates'));
 function renderRes(list) {
   $('tabRes').textContent = 'Reservations (' + list.length + ')';
   if (!list.length) { $('resBox').innerHTML = '<div class="empty">No reservations yet. New requests from the website will show up here.</div>'; return; }
-  $('resBox').innerHTML = '<div class="tablebox res"><div class="trow head"><span>Received</span><span>Customer</span><span>Car</span><span>Pick-up</span><span>Return</span><span>Status</span></div>' +
+  $('resBox').innerHTML = '<div class="tablebox res"><div class="trow head"><span>Received</span><span>Customer</span><span>Car</span><span>Pick-up</span><span>Return</span><span>Status</span><span></span></div>' +
     list.map((r) => '<div class="trow"><span class="note" style="font-size:14px">' + esc(r.received) + '</span>' +
       '<div style="display:flex;flex-direction:column;gap:2px;min-width:0"><strong>' + esc(r.name) + '</strong><a href="tel:' + esc(r.phone.replace(/[^0-9+]/g, '')) + '">' + esc(r.phone) + '</a><a href="mailto:' + esc(r.email) + '">' + esc(r.email) + '</a></div>' +
       '<div><strong>' + esc(r.car) + '</strong><div class="note">Age ' + esc(r.age) + (r.lang ? ' · ' + esc(r.lang.toUpperCase()) : '') + '</div></div>' +
       '<span>' + esc(r.pick) + '</span><span>' + esc(r.ret) + '</span>' +
-      '<select aria-label="Status" class="st-' + esc(r.status) + '" data-id="' + esc(r.id) + '">' + ['New', 'Confirmed', 'Cancelled'].map((s) => '<option' + (s === r.status ? ' selected' : '') + '>' + s + '</option>').join('') + '</select></div>').join('') + '</div>';
+      '<select aria-label="Status" class="st-' + esc(r.status) + '" data-id="' + esc(r.id) + '">' + ['New', 'Confirmed', 'Cancelled'].map((s) => '<option' + (s === r.status ? ' selected' : '') + '>' + s + '</option>').join('') + '</select><button type="button" class="linkbtn" style="color:#B42318;font-weight:600;text-decoration:none" data-del-res="' + esc(r.id) + '" data-name="' + esc(r.name) + '">Delete</button></div>').join('') + '</div>';
 }
 $('resBox').addEventListener('change', async (e) => {
   const sel = e.target.closest('select[data-id]'); if (!sel) return;
@@ -483,6 +483,18 @@ $('resBox').addEventListener('change', async (e) => {
     if (r.ok) sel.className = 'st-' + sel.value; else alertStaff('Could not save the status. Please try again.');
   } catch (x) { alertStaff('Could not save the status. Please try again.'); }
   sel.disabled = false;
+});
+$('resBox').addEventListener('click', async (e) => {
+  const b = e.target.closest('[data-del-res]'); if (!b) return;
+  if (!window.confirm('Delete the reservation of ' + b.dataset.name + '? This cannot be undone.')) return;
+  b.disabled = true; b.textContent = 'Deleting…';
+  try {
+    const r = await post({ action: 'deleteRes', password: staffPw, id: b.dataset.delRes });
+    if (r.ok) {
+      const l = await post({ action: 'list', password: staffPw });
+      if (l.ok) renderRes(l.reservations); else b.closest('.trow').remove();
+    } else { b.disabled = false; b.textContent = 'Delete'; alertStaff('Could not delete the reservation. Please try again.'); }
+  } catch (x) { b.disabled = false; b.textContent = 'Delete'; alertStaff('Could not delete the reservation. Please try again.'); }
 });
 function alertStaff(msg) { $('ratesMsg').textContent = ''; const p = document.createElement('p'); p.className = 'alert'; p.textContent = msg; $('resBox').prepend(p); setTimeout(() => p.remove(), 5000); }
 $('refreshBtn').addEventListener('click', async () => {
